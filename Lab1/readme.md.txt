@@ -1,0 +1,1 @@
+Scopul lucrării este de a mă obișnui cu limbajul C și cu modul în care pot fi folosite operațiile aritmetice și logice. În cadrul acestei lucrări voi lucra cu toți operatorii aritmetici și logici și voi exersa utilizarea funcțiilor de intrare și ieșire, precum scanf și printf.
